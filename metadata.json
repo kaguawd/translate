@@ -1,0 +1,5 @@
+{
+  "name": "Gen Z Minecraft Translator",
+  "description": "A specialized tool for translating Minecraft SRT subtitles into Gen Z Vietnamese style and automatically segmenting long videos into Shorts with engaging hooks.",
+  "requestFramePermissions": []
+}
